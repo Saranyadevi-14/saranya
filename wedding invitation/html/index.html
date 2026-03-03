@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saranyadevi ❤️ Marimuthu | Wedding Invitation</title>
+    <meta name="description" content="You are cordially invited to celebrate the wedding of Saranyadevi and Marimuthu on 18th May 2026">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <style>
+        /* ========== CSS Variables ========== */
+        :root {
+            --coral: #ed4625d8;
+            --coral-dark: #d4908a;
+            --blush: #fdf2f0;
+            --cream: #fefcfb;
+            --gold: #d4a574;
+            --text-dark: #4a3f3f;
+            --text-muted: #7a6b6b;
+        }
+        /* ========== Base Styles ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--text-dark);
+            background-color: var(--cream);
+            overflow-x: hidden;
+        }
+        /* ========== Typography ========== */
+        .script-font {
+            font-family: 'Great Vibes', cursive;
+        }
+        .display-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-coral {
+            color: var(--coral) !important;
+        }
+        .letter-spacing {
+            letter-spacing: 4px;
+        }
+        /* ========== Backgrounds ========== */
+        .bg-cream {
+            background-color: var(--cream);
+        }
+        .gradient-romantic {
+            background: linear-gradient(135deg, var(--blush) 0%, var(--cream) 50%, #fff5f3 100%);
+        }
+        /* ========== Music Modal ========== */
+        .music-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+        .music-modal {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 400px;
+            margin: 1rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            animation: modalFadeIn 0.5s ease;
+        }
+        @keyframes modalFadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        .music-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .music-modal h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .music-modal p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+        /* ========== Floating Music Button ========== */
+        .music-toggle-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--coral) 0%, var(--coral-dark) 100%);
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(232, 165, 152, 0.4);
+            transition: all 0.3s ease;
+        }
+        .music-toggle-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(232, 165, 152, 0.6);
+        }
+        /* ========== Navigation ========== */
+        .wedding-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            padding: 0.8rem 0;
+        }
+        .wedding-nav .navbar-brand {
+            font-size: 45px;
+        }
+        .wedding-nav .nav-link {
+            color: var(--text-dark) !important;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+            padding: 0.5rem 1rem !important;
+            transition: color 0.3s ease;
+            font-size: 25px;
+        }
+        .wedding-nav .nav-link:hover {
+            color: var(--coral) !important;
+        }
+        /* ========== Hero Section ========== */
+        .hero-section {
+            min-height: 100vh;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: #f8085c;
+            padding: 2rem;
+        }
+        .hero-content h1 {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            font-size: 42px;
+        }
+        .hero-content .display-1 {
+            font-size: 4rem;
+        }
+        @media (max-width: 768px) {
+            .hero-content .display-1 {
+                font-size: 2.5rem;
+            }
+        }
+        /* ========== Heart Divider ========== */
+        .heart-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .heart-divider .line {
+            width: 80px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--coral), transparent);
+        }
+        .heart-divider.light .line {
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+        }
+        .heart-divider .heart {
+            font-size: 1.5rem;
+            animation: heartbeat 1.5s infinite;
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        /* ========== Save Date Badge ========== */
+        .save-date-badge {
+            display: inline-block;
+            background: rgba(255, 249, 249, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 254, 254, 0.3);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 25px;
+        }
+        /* ========== Scroll Indicator ========== */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: black;
+            font-size: 2rem;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+        /* ========== Section Badge ========== */
+        .section-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--blush) 0%, #fff 100%);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: var(--coral);
+            border: 1px solid rgba(232, 165, 152, 0.3);
+        }
+        /* ========== Floral Divider ========== */
+        .floral-divider {
+            max-width: 200px;
+            opacity: 0.8;
+        }
+        /* ========== Sparkle ========== */
+        .sparkle {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 1rem;
+            animation: sparkle 2s infinite;
+        }
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+        /* ========== Quote Box ========== */
+        .quote-box {
+            background: linear-gradient(135deg, rgba(232, 165, 152, 0.1) 0%, rgba(212, 165, 116, 0.1) 100%);
+            padding: 1.5rem;
+            border-radius: 15px;
+            border-left: 4px solid var(--coral);
+            font-size: 22px;
+            color: black;
+        }
+        .quote-mark {
+            font-size: 35px;
+            color: var(--coral);
+            opacity: 0.5;
+            line-height: 1;
+        }
+        /* ========== Countdown ========== */
+        .countdown-box {
+            background: white;
+            padding: 1.5rem 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            min-width: 100px;
+        }
+        .countdown-number {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--coral);
+            line-height: 1;
+        }
+        .countdown-label {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        /* ========== Couple Section ========== */
+        .couple-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .couple-card:hover {
+            transform: translateY(-10px);
+        }
+        .couple-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 4px solid white;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.couple-avatar.groom {
+    background-image: url('images/mari.png'); 
+}
+
+.couple-avatar.bride {
+    background-image: url('images/saranya-removebg-preview.png'); 
+}
+
+/* Overlay for better text contrast if needed */
+.couple-avatar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.2); /* slight dark overlay */
+    z-index: 1;
+}
+
+.couple-avatar > * {
+    position: relative;
+    z-index: 2;
+}
+
+        .couple-details {
+            background: var(--blush);
+            padding: 1rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+        }
+        .couple-details p {
+            margin-bottom: 0.5rem;
+            font-size: 20px;
+        }
+        .couple-center-image {
+            position: relative;
+            display: inline-block;
+        }
+        .couple-center-image img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border: 8px solid white;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+        }
+        .floating-heart {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            font-size: 3rem;
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        /* ========== Timeline ========== */
+        #story {
+    background-image: url('images/love\ img.jpeg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* parallax effect */
+    position: relative;
+}
+
+#story::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+   
+    z-index: 1;
+}
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--coral), var(--gold));
+            border-radius: 3px;
+        }
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            width: 50%;
+            padding: 0 40px;
+        }
+        .timeline-item.left {
+            left: 0;
+            text-align: right;
+        }
+        .timeline-item.right {
+            left: 50%;
+            text-align: left;
+        }
+        @media (max-width: 768px) {
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                text-align: left !important;
+                padding-left: 60px;
+                padding-right: 20px;
+            }
+        }
+        .timeline-content {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+        .timeline-emoji {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .timeline-date {
+            display: inline-block;
+            background: var(--coral);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+        .timeline-content h4 {
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+        .timeline-content p {
+            color: var(--text-muted);
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+        /* ========== Events ========== */
+        .event-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        .event-card:hover {
+            transform: translateY(-5px);
+        }
+      
+.event-card:has(.event-header.engagement) {
+    background-image: url('images/enga.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.event-card:has(.event-header.wedding) {
+    background-image: url('images/bgimg.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.event-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(235, 211, 211, 0.4); 
+    z-index: 1;
+    border-radius: 20px;
+}
+
+.event-header, .event-body, .floating-heart-small {
+    position: relative;
+    z-index: 2;
+}
+
+.event-header.engagement,
+.event-header.wedding {
+    background: none !important;
+    padding: 2rem;
+}
+
+        .event-emoji {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .event-header h3 {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+        }
+        .event-body {
+            padding: 2rem;
+        }
+        .event-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        .event-icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        .event-detail small {
+            display: block;
+            color: var(--text-dark);
+            font-size: 22px;
+        }
+        .event-detail p {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+        }
+        .event-description {
+            color: black;
+            font-style: italic;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px dashed rgba(0,0,0,0.1);
+            font-size: 20px;
+        }
+        .floating-heart-small {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 1.5rem;
+            animation: float 3s ease-in-out infinite;
+        }
+        /* ========== Family Section ========== */
+       .family-card {
+    background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,248,240,0.8));
+    border-radius: 25px;
+    padding: 2.5rem;
+    box-shadow: 0 20px 60px rgba(232,165,152,0.2);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.family-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--coral), var(--gold));
+}
+
+.family-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 80px rgba(232,165,152,0.3);
+}
+
+.family-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.family-icon {
+    font-size: 3rem;
+    background: linear-gradient(135deg, var(--coral), var(--blush));
+    padding: 1rem;
+    border-radius: 50%;
+    box-shadow: 0 8px 25px rgba(232,165,152,0.4);
+    animation: pulse 2s infinite;
+}
+
+.family-member {
+    background: rgba(255,255,255,0.7);
+    border-left: 4px solid var(--coral);
+    padding: 1.2rem 1.5rem;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.family-member:hover {
+    background: white;
+    transform: translateX(8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.family-member span {
+    font-size: 1.8rem;
+    margin-right: 1rem;
+}
+
+.united-badge {
+    
+    box-shadow: 0 15px 40px rgba(232,165,152,0.4);
+    transform: translateY(0);
+    transition: all 0.4s ease;
+    animation: bounce 3s infinite;
+}
+
+.united-badge:hover {
+    transform: translateY(-5px);
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-10px); }
+    60% { transform: translateY(-5px); }
+}
+
+        /* ========== Gallery ========== */
+        .gallery-placeholder {
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, var(--blush) 0%, #fff 100%);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed rgba(232, 165, 152, 0.5);
+            transition: all 0.3s ease;
+        }
+        .gallery-placeholder:hover {
+            border-color: var(--coral);
+            transform: scale(1.02);
+        }
+        .gallery-emoji {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        .gallery-label {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        /* ========== Contact ========== */
+        .contact-card {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+        .contact-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        /* ========== Buttons ========== */
+        .btn-coral {
+            background: linear-gradient(135deg, var(--coral) 0%, var(--coral-dark) 100%);
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-coral:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(232, 165, 152, 0.4);
+            color: white;
+        }
+        /* ========== Footer ========== */
+        .wedding-footer {
+            background: linear-gradient(135deg, var(--coral) 0%, var(--coral-dark) 100%);
+        }
+        /* ========== Animations ========== */
+        .fade-in {
+            animation: fadeIn 1s ease forwards;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* ========== Scrollbar ========== */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--cream);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--coral);
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--coral-dark);
+        }
+        /* ========== Hidden Class ========== */
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Audio Element -->
+    <audio id="bgMusic" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" preload="auto"></audio>
+    <!-- Music Welcome Modal -->
+    <div class="music-modal-overlay" id="musicModal">
+        <div class="music-modal">
+            <div class="music-icon">🎵</div>
+            <h3 class="script-font text-coral">Welcome!</h3>
+            <p>Would you like to enjoy this invitation with beautiful background music?</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <button class="btn btn-coral" onclick="playMusic()">
+                    🎵 Play Music
+                </button>
+                <button class="btn btn-outline-secondary" onclick="closeModal()">
+                    Continue Silent
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- Floating Music Button -->
+    <button class="music-toggle-btn hidden" id="musicToggle" onclick="toggleMusic()">
+        🔇
+    </button>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top wedding-nav">
+        <div class="container">
+            <a class="navbar-brand script-font" href="#home">
+                S ❤️ M
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home" onclick="scrollToSection('home')">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#couple" onclick="scrollToSection('couple')">Couple</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#story" onclick="scrollToSection('story')">Story</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#events" onclick="scrollToSection('events')">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#family" onclick="scrollToSection('family')">Family</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" onclick="scrollToSection('contact')">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section" style="background-image: url('images/hero.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-center">
+            <p class="text-uppercase letter-spacing mb-3">Wedding Invitation</p>
+            <h1 class="script-font display-1 text-dark mb-2">Saranyadevi</h1>
+            <div class="heart-divider light">
+                <span class="line"></span>
+                <span class="heart"><img src="images/rin.png" style="width: 80px; height: 80px;"></span>
+                <span class="line"></span>
+            </div>
+            <h1 class="script-font display-1 text-dark mt-2">Marimuthu</h1>
+            <p class="display-font fs-4 mt-4">We're Getting Married!</p>
+            <div class="save-date-badge mt-4">
+                Save The Date: <span class="text-coral fw-bold">18th May 2026</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>↓</span>
+        </div>
+    </section>
+    <!-- Welcome Section -->
+    <section class="py-5 bg-cream">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <span class="sparkle">✨</span>
+                    <h2 class="script-font display-4 text-coral mb-4">With Hearts Full of Love</h2>
+                    <img src="https://i.imgur.com/FXBPXQE.png" alt="Floral decoration" class="floral-divider mb-4" onerror="this.style.display='none'">
+                    <p class="lead mb-4" style="font-size: 25px;">
+                        With hearts full of love and happiness, we are delighted to announce our wedding celebrations 💖
+                    </p>
+                    <p class="mb-4" style="font-size: 18px;">
+                        What began as a simple meeting turned into a beautiful journey of friendship, love, and togetherness.
+                    </p>
+                    <div class="heart-divider mb-4">
+                        <span class="line"></span>
+                        <span class="heart">❤️</span>
+                        <span class="line"></span>
+                    </div>
+                    <p class="mb-4" style="font-size: 18px; color: black;">
+                        After <span class="text-coral fw-bold">6 years of love</span>, with the blessings of our families, 
+                        we are excited to begin this new chapter of our lives. Your presence and blessings mean the world to us ❤️
+                    </p>
+                    <div class="quote-box">
+                        <em>— With love, from all our family members</em>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Countdown Section -->
+    <section class="py-5 gradient-romantic">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="script-font display-4 text-coral">Counting Down To Forever</h2>
+                <p class="text-muted" style="font-size: 20px;" >18th May 2026 💐 Wedding Day</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-auto">
+                    <div class="d-flex gap-3 gap-md-4 flex-wrap justify-content-center" id="countdown">
+                        <div class="countdown-box">
+                            <span class="countdown-number" id="days">00</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="countdown-number" id="minutes">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="countdown-number" id="seconds">00</span>
+                            <span class="countdown-label">Seconds</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Couple Section -->
+    <section id="couple" class="py-5 gradient-romantic">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="section-badge">💑 Meet The Couple</span>
+                <h2 class="script-font display-4 text-coral mt-2">The Happy Couple</h2>
+            </div>
+            <div class="row align-items-center g-4">
+                <!-- Groom -->
+                <div class="col-lg-4">
+                    <div class="couple-card text-center">
+                        <div class="couple-avatar groom"></div>
+                        <h3 class="display-font fs-4 mt-4">R. Marimuthu</h3>
+                        <p class="script-font text-coral fs-5">The Groom</p>
+                        <div class="couple-details text-start">
+                            <p>🎓 B.E Mechanical Engineer</p>
+                            <p>💼 Senior Engineer</p>
+                            <p>🏢 APA Engineering Pvt Ltd</p>
+                        </div>
+                        <p class="fst-italic text-dark mt-3">
+                            "A responsible and caring person with strong values. His calm nature, dedication, and love make every moment meaningful."
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Center Image -->
+                <div class="col-lg-4 text-center">
+                    <div class="couple-center-image">
+                        <img src="images/ring.avif" alt="Couple" class="img-fluid rounded-circle">
+                        <div class="floating-heart">❤️</div>
+                    </div>
+                </div>
+                
+                <!-- Bride -->
+                <div class="col-lg-4">
+                    <div class="couple-card text-center">
+                        <div class="couple-avatar bride"></div>
+                        <h3 class="display-font fs-4 mt-4">T. Saranyadevi</h3>
+                        <p class="script-font text-coral fs-5">The Bride</p>
+                        <div class="couple-details text-start">
+                            <p>🎓 BCA Graduate</p>
+                            <p>💻 Full Stack Developer</p>
+                            <p>🚀 Tech Enthusiast</p>
+                        </div>
+                        <p class="fst-italic text-dark mt-3">
+                            "A passionate and positive soul who believes in growth, creativity, and love. Her smile and understanding bring warmth to every journey."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Love Story Section -->
+    <section id="story" class="py-5 bg-cream">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="section-badge">❤️ Our Journey</span>
+                <h2 class="script-font display-4 text-coral mt-2">Our Love Story</h2>
+                <p class="text-muted">Our love story began in a simple and beautiful place — our grandma's house 💫</p>
+            </div>
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-emoji">🏠</span>
+                        <span class="timeline-date">April 2020</span>
+                        <h4 class="display-font">Where It All Began</h4>
+                        <p>We first met at our grandma's house. A simple meeting that changed everything.</p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-emoji">✨</span>
+                        <span class="timeline-date">2020 - 2021</span>
+                        <h4 class="display-font">Friendship Blossoms</h4>
+                        <p>What started as friendship slowly turned into love without us even realizing it.</p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-emoji">💕</span>
+                        <span class="timeline-date">2022 - 2023</span>
+                        <h4 class="display-font">Growing Together</h4>
+                        <p>From conversations to understanding each other deeply, our bond grew stronger day by day.</p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <span class="timeline-emoji">🛵</span>
+                        <span class="timeline-date">Memorable Moments</span>
+                        <h4 class="display-font">Our Adventures</h4>
+                        <p>Our first bike ride together and peaceful temple dates, where every small moment felt special.</p>
+                    </div>
+                </div>
+                
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-emoji">💍</span>
+                        <span class="timeline-date">2026</span>
+                        <h4 class="display-font">Forever Begins</h4>
+                        <p>After 6 wonderful years of love, with family support and blessings, we decided to turn our love story into a lifetime commitment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Quote Section -->
+    <section class="py-5 gradient-romantic">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <span class="quote-mark">❝</span>
+                    <p class="display-font fs-3 fst-italic mb-4">
+                        "In all the world, there is no heart for me like yours. 
+                        In all the world, there is no love for you like mine."
+                    </p>
+                    <div class="heart-divider">
+                        <span class="line"></span>
+                        <span class="heart">❤️</span>
+                        <span class="line"></span>
+                    </div>
+                    <p class="text-muted mt-3">— Maya Angelou</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Events Section -->
+    <section id="events" class="py-5 gradient-romantic">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="section-badge">📅 Mark Your Calendar</span>
+                <h2 class="script-font display-4 text-coral mt-2">Wedding Events</h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <!-- Engagement -->
+                <div class="col-md-6">
+                    <div class="event-card">
+                        <div class="event-header engagement">
+                            <span class="event-emoji">💐</span>
+                            <h3>Engagement</h3>
+                        </div>
+                        <div class="event-body">
+                            <div class="event-detail">
+                                <span class="event-icon">📆</span>
+                                <div>
+                                    <small>Date</small>
+                                    <p class="mb-0 fw-bold">17th May 2026</p>
+                                </div>
+                            </div>
+                            <div class="event-detail">
+                                <span class="event-icon">⏰</span>
+                                <div>
+                                    <small>Time</small>
+                                    <p class="mb-0 fw-bold">10.30 AM – 12:30 PM</p>
+                                </div>
+                            </div>
+                            <div class="event-detail">
+                                <span class="event-icon">📍</span>
+                                <div>
+                                    <small>Venue</small>
+                                    <p class="mb-0 fw-bold">Ramco Marriage Hall</p>
+                                </div>
+                            </div>
+                            <p class="event-description">Join us as we exchange rings and begin our forever journey.</p>
+                        </div>
+                        <div class="floating-heart-small">❤️</div>
+                    </div>
+                </div>
+                
+                <!-- Wedding -->
+                <div class="col-md-6">
+                    <div class="event-card">
+                        <div class="event-header wedding">
+                            <span class="event-emoji">🕉️</span>
+                            <h3>Wedding Ceremony</h3>
+                        </div>
+                        <div class="event-body">
+                            <div class="event-detail">
+                                <span class="event-icon">📆</span>
+                                <div>
+                                    <small>Date</small>
+                                    <p class="mb-0 fw-bold">18th May 2026</p>
+                                </div>
+                            </div>
+                            <div class="event-detail">
+                                <span class="event-icon">⏰</span>
+                                <div>
+                                    <small>Muhurtham Time</small>
+                                    <p class="mb-0 fw-bold">9:00 AM – 10:30 AM</p>
+                                </div>
+                            </div>
+                            <div class="event-detail">
+                                <span class="event-icon">📍</span>
+                                <div>
+                                    <small>Venue</small>
+                                    <p class="mb-0 fw-bold">Vishva MAHAL A/C, Dhalavaipuram</p>
+                                </div>
+                            </div>
+                            <p class="event-description">Witness our sacred union as we tie the knot in a traditional ceremony.</p>
+                            <p class="text-coral mb-0"><small>✨ Love-cum-Arranged Marriage 💍</small></p>
+                        </div>
+                        <div class="floating-heart-small">❤️</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Family Section -->
+    <section id="family" class="py-5 bg-cream">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="section-badge">👨‍👩‍👧‍👦 Our Families</span>
+                <h2 class="script-font display-4 text-coral mt-2">Family Details</h2>
+                <p class="text-muted">With love and blessings from our beloved families</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <!-- Bride's Family -->
+                <div class="col-md-6">
+                    <div class="family-card">
+                        <div class="family-header bride-family">
+                            <span class="family-icon">👪</span>
+                            <div>
+                                <h4 class="display-font mb-0">Bride's Family</h4>
+                                <p class="script-font text-coral mb-0">Saranyadevi's Family</p>
+                            </div>
+                        </div>
+                        <div class="family-members">
+                            <div class="family-member">
+                                <span>👨</span>
+                                <div>
+                                    <small>Father</small>
+                                    <p class="mb-0 fw-bold">V. Thirumalaikumar</p>
+                                </div>
+                            </div>
+                            <div class="family-member">
+                                <span>👩</span>
+                                <div>
+                                    <small>Mother</small>
+                                    <p class="mb-0 fw-bold">T. Muthumari</p>
+                                </div>
+                            </div>
+                            <div class="family-member">
+                                <span>👧</span>
+                                <div>
+                                    <small>Sister</small>
+                                    <p class="mb-0 fw-bold">T. Sivasankari</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Groom's Family -->
+                <div class="col-md-6">
+                    <div class="family-card">
+                        <div class="family-header groom-family">
+                            <span class="family-icon">👪</span>
+                            <div>
+                                <h4 class="display-font mb-0">Groom's Family</h4>
+                                <p class="script-font text-coral mb-0">Marimuthu's Family</p>
+                            </div>
+                        </div>
+                        <div class="family-members">
+                            <div class="family-member">
+                                <span>👨</span>
+                                <div>
+                                    <small>Father</small>
+                                    <p class="mb-0 fw-bold">M. Rajaram</p>
+                                </div>
+                            </div>
+                            <div class="family-member">
+                                <span>👩</span>
+                                <div>
+                                    <small>Mother</small>
+                                    <p class="mb-0 fw-bold">R. Ramalakshimi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <span class="united-badge">❤️ United with love and blessings ❤️</span>
+            </div>
+        </div>
+    </section>
+   
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 gradient-romantic">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="section-badge">📞 Get In Touch</span>
+                <h2 class="script-font display-4 text-coral mt-2">Contact & Blessings</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="contact-card text-center">
+                        <div class="contact-icon">📱</div>
+                        <h3 class="display-font fs-4">Reach Out To Us</h3>
+                        <p class="mb-4">Your blessings and good wishes are precious to us. Please join us and make our celebration memorable ❤️</p>
+                        <div class="d-flex gap-3 justify-content-center flex-wrap mb-4">
+                            <a href="tel:8072410728" class="btn btn-coral btn-lg">
+                                📞 8072410728
+                            </a>
+                            <a href="https://wa.me/918072410728" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg">
+                                💬 WhatsApp
+                            </a>
+                        </div>
+                        <hr>
+                        <p class="fst-italic text-muted">"We can't wait to celebrate this special day with you!"</p>
+                        <p class="script-font text-coral fs-5">❤️ Saranya & Marimuthu ❤️</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="wedding-footer py-5">
+        <div class="container text-center">
+            <h3 class="script-font display-5 text-white mb-3">Saranya & Marimuthu</h3>
+            <div class="heart-divider light mb-3">
+                <span class="line"></span>
+                <span class="heart">❤️</span>
+                <span class="line"></span>
+            </div>
+            <p class="text-white-50 mb-2">18th May 2026 • Dhalavaipuram</p>
+            <p class="text-white-50 small">Thank you for being part of our special day</p>
+            <hr class="border-white-50 my-4">
+            <p class="text-white-50 small mb-0">Made with ❤️ for our forever journey</p>
+        </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script>
+        // ========== Music Player ==========
+        const bgMusic = document.getElementById('bgMusic');
+        const musicModal = document.getElementById('musicModal');
+        const musicToggle = document.getElementById('musicToggle');
+        let isPlaying = false;
+        function playMusic() {
+            bgMusic.volume = 0.3;
+            bgMusic.loop = true;
+            bgMusic.play().catch(err => console.log('Audio play failed:', err));
+            isPlaying = true;
+            musicModal.classList.add('hidden');
+            musicToggle.classList.remove('hidden');
+            musicToggle.textContent = '🔊';
+        }
+        function closeModal() {
+            musicModal.classList.add('hidden');
+            musicToggle.classList.remove('hidden');
+        }
+        function toggleMusic() {
+            if (isPlaying) {
+                bgMusic.pause();
+                musicToggle.textContent = '🔇';
+            } else {
+                bgMusic.play().catch(err => console.log('Audio play failed:', err));
+                musicToggle.textContent = '🔊';
+            }
+            isPlaying = !isPlaying;
+        }
+        // ========== Countdown Timer ==========
+        function updateCountdown() {
+            const weddingDate = new Date('2026-05-18T09:30:00').getTime();
+            const now = new Date().getTime();
+            const difference = weddingDate - now;
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+                const minutes = Math.floor((difference / 1000 / 60) % 60);
+                const seconds = Math.floor((difference / 1000) % 60);
+                document.getElementById('days').textContent = days.toString().padStart(2, '0');
+                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            }
+        }
+        // Update countdown every second
+        setInterval(updateCountdown, 1000);
+        updateCountdown(); // Initial call
+        // ========== Smooth Scroll ==========
+        function scrollToSection(id) {
+            event.preventDefault();
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+            
+            // Close mobile nav if open
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            if (navbarCollapse.classList.contains('show')) {
+                const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                bsCollapse.hide();
+            }
+        }
+        // ========== Scroll Animations ==========
+        function handleScrollAnimations() {
+            const elements = document.querySelectorAll('.couple-card, .event-card, .family-card, .timeline-content');
+            
+            elements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                const isVisible = rect.top < window.innerHeight - 100;
+                
+                if (isVisible) {
+                    el.classList.add('fade-in');
+                }
+            });
+        }
+        window.addEventListener('scroll', handleScrollAnimations);
+        handleScrollAnimations(); // Initial check
+    </script>
+</body>
+</html>
